@@ -486,11 +486,6 @@ p { text-wrap: pretty; }
   font-weight: 680;
 }
 
-.working-papers .paper-subtitle {
-  display: block;
-  margin-top: 3px;
-}
-
 .working-papers article > p:last-child {
   margin: 0;
   color: var(--brown-750);
@@ -757,11 +752,6 @@ p { text-wrap: pretty; }
   align-items: start;
 }
 
-.availability-stack {
-  display: grid;
-  gap: 18px;
-}
-
 .repository-panel {
   padding: 38px;
   border: 1px solid var(--line);
@@ -1023,4 +1013,14 @@ p { text-wrap: pretty; }
     scroll-behavior: auto !important;
     transition-duration: .01ms !important;
   }
+}
+
+.working-papers .paper-subtitle {
+  display: block;
+  margin-top: 3px;
+}
+
+.availability-stack {
+  display: grid;
+  gap: 18px;
 }
