@@ -486,6 +486,11 @@ p { text-wrap: pretty; }
   font-weight: 680;
 }
 
+.working-papers .paper-subtitle {
+  display: block;
+  margin-top: 3px;
+}
+
 .working-papers article > p:last-child {
   margin: 0;
   color: var(--brown-750);
@@ -750,6 +755,11 @@ p { text-wrap: pretty; }
   grid-template-columns: 1.15fr .85fr;
   gap: 34px;
   align-items: start;
+}
+
+.availability-stack {
+  display: grid;
+  gap: 18px;
 }
 
 .repository-panel {
